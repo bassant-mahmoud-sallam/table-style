@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "Be Vietnam Pro", sans-serif;
+    min-height: 120vh;
+}
+.heading {
+    background-color: #F8FAFC;
+    position: relative;
+    text-align: center;
+    padding: 90px;
+    border-bottom: 1px solid #E5E7EB;
+}
+.heading .info {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.heading .info h1 {
+    font-size: 32px;
+    font-weight: 700;
+    font-style: bold;
+}
+.heading .info p {
+    width: 400px;
+    color: #4D5562;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.table {
+    margin-top: 60px;
+    overflow: auto;
+}
+table{
+    width: 1200px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    border-spacing: 0;
+}
+table thead tr td {
+    padding: 20px 0px 50px;
+}
+table thead tr td span {
+    display: block;
+}
+table thead tr td span.type {
+    color: #263FA9;
+    font-weight: 600;
+}
+table thead tr td span.price {
+    font-size: 64px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+table thead tr td span.time {
+    color: #4D5562;
+}
+
+table tbody td:not(td.last) {
+    padding: 15px 0px;
+    border-bottom: 1px solid #4D556233;
+}
+
+
+table thead tr td.popular {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+table thead tr td span.time.popular {
+    color: #E5E7EB;
+}
+table thead tr td span.type.popular {
+    background-color: #263FA9;
+    width: fit-content;
+    color: #FFFFFF;
+    margin: auto;
+    padding: 3px 20px;
+    border-radius: 20px;
+}
+
+td.popular {
+    background-color: #121826;
+    color: #FFFFFF;
+}
+td.left {
+    text-align: left;
+    background-color: #E5E7EB;
+    font-weight: 600;
+    padding: 15px 0px 15px 15px !important;
+}
+td.left.top {
+    border-top-left-radius: 6px;
+}
+td.left.bottom {
+    border-bottom-left-radius: 6px;
+}
+
+td.popular.arrow {
+    background-color: #7C4F1E;
+    border-bottom-left-radius: 13px;
+    border-bottom-right-radius: 13px;
+    color: #FFFFFF;
+}
+tbody td.last {
+    padding: 20px 0px;
+    cursor: pointer;
+    position: relative;
+    color: #263FA9;
+}
+tbody td.last img {
+    position: absolute;
+    bottom: 18px;;
+}
+
+@media (max-width:640px) {
+    .heading .info p {
+        width:350px;;
+    }
+}
+
